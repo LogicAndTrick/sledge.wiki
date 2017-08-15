@@ -1,0 +1,3 @@
+- Native primitives (root, solid, entity, group)
+- Map data, map object data
+- Adding custom elements
