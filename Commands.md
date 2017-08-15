@@ -98,12 +98,12 @@ Here's a very basic example to demonstrate an `ICommand` implementation:
 ```csharp
 [Export(typeof(ICommand))]
 [CommandID("Examples:Example2")]
-public abstract class ExampleCommand : ICommand
+public class ExampleCommand : ICommand
 {
     public string Name { get; set; } = "Example";
     public string Details { get; set; } = "Example";
 
-    public virtual bool IsInContext(IContext context)
+    public bool IsInContext(IContext context)
     {
         return true;
     }
