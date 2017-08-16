@@ -12,6 +12,7 @@ First, we should create an empty class for the command. I've pre-implemented som
 [MenuItem("Tools", "", "Transform", "D")]
 [CommandID("BspEditor:Tools:Transform")]
 [MenuImage(typeof(Resources), nameof(Resources.Menu_Transform))]
+[DefaultHotkey("Ctrl+M")]
 public class Transform : BaseCommand
 {
     public override string Name { get; set; } = "Transform";
